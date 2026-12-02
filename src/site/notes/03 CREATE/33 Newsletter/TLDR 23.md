@@ -166,7 +166,7 @@ Seth Godin: a long walk and calm conversation are an incredible combination if y
 - **[[Raspberry Pi\|Raspberry Pi]]** — $5 Model Zero oh yes, Raspberry Pi Foundation hacked projects.
 - **[[Doug Belshaw\|Doug Belshaw]]** — Unboxing video for Model Zero, showing what's possible.
 - **[[Soundtrap\|Soundtrap]]** — Kevin Hodgson collaborative music making with online jam partners.
-- **[[01 CONSUME/16 People/Seth Godin\|Seth Godin]]** — Long walk calm conversation building bridges.
+- **[[03 CREATE/37 Projects/Active/Agent Development/Librarian/People pending review/Seth Godin\|Seth Godin]]** — Long walk calm conversation building bridges.
 
 ---
 

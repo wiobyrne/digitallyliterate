@@ -161,7 +161,7 @@ Mihaly Csikszentmihalyi: The self expands through acts of self forgetfulness. Gr
 - **[[Flow States\|Flow States]]** — Meditation and visual thinking, meditative practices involved in coloring and design.
 - **[[Today I Learned\|Today I Learned]]** — Public journal I started keeping, write for five minutes 200 words each morning, I chose to do this publicly you don't have to.
 - **[[Public Journaling\|Public Journaling]]** — These posts may become something later on or they might just be archive of my thinking and learning over time.
-- **[[01 CONSUME/16 People/Mihaly Csikszentmihalyi\|Mihaly Csikszentmihalyi]]** — The self expands through acts of self forgetfulness.
+- **[[03 CREATE/37 Projects/Active/Agent Development/Librarian/People pending review/Mihaly Csikszentmihalyi\|Mihaly Csikszentmihalyi]]** — The self expands through acts of self forgetfulness.
 
 ---
 

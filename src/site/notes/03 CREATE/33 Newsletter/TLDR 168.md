@@ -137,7 +137,7 @@ Buddha's teaching about truth's inevitable emergence resonates with this issue's
 - [[Algorithmic Power\|Algorithmic Power]] — [[Chauncey DeVega\|Chauncey DeVega]] argues algorithms reproduce social inequality and serve powerful interests rather than creating democratic equality through seemingly neutral mathematical automation in [[Algorithmic Bias\|Algorithmic Bias]].
 - [[Internet Bill of Rights\|Internet Bill of Rights]] — [[Ro Khanna\|Ro Khanna]] proposes ten fundamental digital protections including opt-in consent data portability and net neutrality treating internet access as basic right in [[Digital Rights\|Digital Rights]].
 - [[School Surveillance\|School Surveillance]] — Police-grade monitoring technology in schools raises questions about funding priorities privacy erosion and normalizing surveillance for students in [[Student Privacy\|Student Privacy]].
-- [[Stoic Philosophy\|Stoic Philosophy]] — [[01 CONSUME/16 People/Epictetus\|Epictetus]] teaches paradox that we control almost nothing externally yet have complete control over our happiness through chosen responses in [[Digital Wellbeing\|Digital Wellbeing]].
+- [[Stoic Philosophy\|Stoic Philosophy]] — [[03 CREATE/37 Projects/Active/Agent Development/Librarian/People pending review/Epictetus\|Epictetus]] teaches paradox that we control almost nothing externally yet have complete control over our happiness through chosen responses in [[Digital Wellbeing\|Digital Wellbeing]].
 - [[Cybersecurity Practices\|Cybersecurity Practices]] — [[Sheera Frenkel\|Sheera Frenkel]] advises assuming eventual breach and building resilience through two-factor authentication password managers and security auditing in [[Information Security\|Information Security]].
 
 ---
