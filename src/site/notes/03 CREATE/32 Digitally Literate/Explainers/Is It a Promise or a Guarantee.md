@@ -1,68 +1,41 @@
 ---
-{"dg-publish":true,"dg-permalink":"promise-or-guarantee","permalink":"/promise-or-guarantee/","title":"Is It a Promise or a Guarantee?","metatags":{"description":"A company's promise not to look at your data can change with the company; a system built so it cannot look is a guarantee, with limits of its own.","og:title":"Is It a Promise or a Guarantee?","og:description":"A company's promise not to look at your data can change with the company; a system built so it cannot look is a guarantee, with limits of its own.","og:type":"article"},"contentClasses":"dl-note dl-evergreen","tags":["privacy","encryption","digital-literacy","topic/privacy-and-data","topic/security"],"dg-note-properties":{"title":"Is It a Promise or a Guarantee?","description":"A company's promise not to look at your data can change with the company; a system built so it cannot look is a guarantee, with limits of its own.","created":"2026-11-19","last_updated":"2026-12-09","categories":"Evergreen","owner":"human","state":"reader-ready","tags":["privacy","encryption","digital-literacy","topic/privacy-and-data","topic/security"],"connections":["[[03 CREATE/32 Digitally Literate/Explainers/Privacy by Design]]","[[03 CREATE/33 Newsletter/DL 451]]","[[03 CREATE/33 Newsletter/DL 459]]"]}}
+{"dg-publish":true,"dg-permalink":"promise-or-guarantee","permalink":"/promise-or-guarantee/","title":"Is It a Promise or a Guarantee?","metatags":{"description":"What protects your data depends on what holds a company's commitment in place: its intentions, consequences for breaking its word, or a system built so it cannot look.","og:title":"Is It a Promise or a Guarantee?","og:description":"What protects your data depends on what holds a company's commitment in place: its intentions, consequences for breaking its word, or a system built so it cannot look.","og:type":"article"},"contentClasses":"dl-note dl-evergreen","tags":["privacy","encryption","digital-literacy","topic/privacy-and-data","topic/security"],"dg-note-properties":{"title":"Is It a Promise or a Guarantee?","description":"What protects your data depends on what holds a company's commitment in place: its intentions, consequences for breaking its word, or a system built so it cannot look.","created":"2026-11-19","last_updated":"2026-12-09","categories":"Evergreen","owner":"human","state":"reader-ready","tags":["privacy","encryption","digital-literacy","topic/privacy-and-data","topic/security"],"connections":["[[03 CREATE/32 Digitally Literate/Explainers/Privacy by Design]]","[[03 CREATE/33 Newsletter/DL 451]]","[[03 CREATE/33 Newsletter/DL 455]]","[[03 CREATE/33 Newsletter/DL 456]]","[[03 CREATE/33 Newsletter/DL 459]]","[[03 CREATE/32 Digitally Literate/Explainers/Who Checks the Checkers]]"]}}
 ---
 
 
 # Is It a Promise or a Guarantee?
 
-A privacy promise is a statement about what a company will do with your data. A technical guarantee is a limit on what the company can do. "We will never read your messages" is a promise. A system built so the company has no way to read them is a guarantee.
+A promise is a statement about what a company will do with your data. A guarantee is a limit on what it can do. "We will never read your messages" is a promise. A system built so the company has no way to read them is a guarantee.
 
-The common question is, "Does this company say it respects my privacy?" The more useful one is, "What would stop it from changing its mind?" The difference matters whenever a tool asks you to trust it with something personal: your messages, your photos, your health records, your DNA.
+Most commitments fall somewhere between the two. So the useful question isn't "Does this company say it respects my privacy?" It's "What holds this commitment in place?"
 
-## Promises depend on the company staying the same
+## Promises
 
-A privacy policy is only as durable as the company behind it. Policies get rewritten, companies are bought and sold, and courts can order data handed over. None of that requires anyone to act in bad faith.
+A promise is only as durable as the company behind it. Policies get rewritten, companies are bought and sold, and courts can order data handed over, without anyone acting in bad faith. When a company changes hands, its customers are left relying on a promise from a new owner.
 
-The genetic testing company 23andMe is a clear case. After it went bankrupt in 2025, a court approved the sale of its assets, including the genetic data of more than 15 million customers. The buyer, a nonprofit led by one of the company's co-founders, pledged to improve the privacy policies, so customers were now relying on a promise from a new owner.
+## Promises with consequences
 
-Ask: if this company were sold tomorrow, what would happen to what I gave it?
+Some promises cost something to break. A contract can be enforced. A company that sells stock can be sued for hiding its risks. A regulator can act when a company breaks its own privacy policy. Groups can also win binding terms that no individual could negotiate alone.
 
-## Guarantees are built into the system
+These are still promises. The company can still look. But keeping them no longer depends only on its good intentions. It depends on whether someone can find out when a promise is broken and make the company answer. For services that have to read your data to work, such as search, shared documents, or an AI tutor, that is often the best protection available.
 
-A guarantee works differently. End-to-end encryption scrambles a message on the sender's device and unscrambles it only on the recipient's, so the service in the middle never holds a readable copy. A court order cannot make a company produce what it does not have.
+## Guarantees
 
-Signal, an encrypted messaging app, publishes the subpoenas it receives. When a U.S. grand jury demanded account information for 37 phone numbers, the most Signal could provide was when each account was created and when it last connected. Message content and contact lists are not on its servers.
+A guarantee is built into the system. With end-to-end encryption, the service never holds a readable copy of your messages, so there is nothing to hand over when someone demands it. Signal, for example, [publishes the subpoenas it receives](https://signal.org/bigbrother/district-of-columbia/) and how little it was able to provide.
 
-Think of the difference between a postcard and a sealed letter. The mail carrier may promise not to read the postcard. The sealed letter doesn't depend on that promise.
-
-Ask: if someone demanded my data from this company, what could it actually hand over?
-
-## Guarantees have edges too
-
-A guarantee covers something specific, not everything. Encryption usually protects what you say, but the service may still know who you talk to and when (metadata, the information about a message rather than its content). A guarantee also depends on how the whole system is built. An unencrypted backup of your messages, for example, sits outside the protection the app advertises.
-
-A guarantee also rests on math, and math can fail. Encryption works because certain math problems are too hard to solve. In December 2026, reports said AI systems had found a serious weakness in one of the most common kinds. A guarantee can also be weakened on purpose. A U.S. government encryption standard approved in 2006 was withdrawn after leaked documents suggested the National Security Agency had built in a backdoor.
-
-The sealed letter still depends on the envelope. If the glue fails, or the envelope maker built in a way to open it, the seal promises more than it delivers.
-
-Ask: what exactly is protected, what isn't, and who has checked that the protection holds?
-
-## Start close to home
-
-Pick the app that holds your most personal information.
-
-- Does it say it won't look, or that it can't?
-- What happens to your data if the company is sold or shuts down?
-- What does it still keep, such as contacts or timestamps, even if the content is protected?
-- Is it up to date? When the math behind a guarantee breaks, the fix usually arrives as a software update.
-
-## Limits and open questions
-
-Guarantees are not always available or practical. Many useful services need to read data to work, such as search, spam filtering, or shared documents. In those cases, a strong promise backed by law and outside audits may be the best option. A guarantee is also only as good as how it was built, and most people cannot check that themselves.
-
-Open questions:
-
-- When a service has to read your data, what would make its promise trustworthy?
-- Who should verify that a technical guarantee works as described, and what happens when the verifier has reasons not to?
+Guarantees have edges. They cover something specific: encryption can protect what you say but not who you talk to or when. They depend on how the whole system is built. And they rest on math and standards that someone has to check, because even long-trusted encryption math [can turn out to have weaknesses](https://openai.com/index/joint-statement-recent-advances-cryptography/).
 
 ## Newsletter connections
 
 - [[03 CREATE/33 Newsletter/DL 451\|Looks Good on Paper]]: the protection written down is not always the one people live with.
+- [[03 CREATE/33 Newsletter/DL 455\|Who Said No?]]: a prospectus as one of the few times a company is legally required to show its work.
+- [[03 CREATE/33 Newsletter/DL 456\|Who Sets the Terms?]]: teachers' unions negotiating binding terms with an AI company.
 - [[03 CREATE/33 Newsletter/DL 459\|What We Cannot See]]: AI found weaknesses in the math behind encryption, and a past encryption standard turned out to have a backdoor.
 
 ## Related ideas
 
 - [[03 CREATE/32 Digitally Literate/Explainers/Privacy by Design\|Privacy by Design]]: why staying safe shouldn't depend on each person finding the right settings.
+- [[03 CREATE/32 Digitally Literate/Explainers/Who Checks the Checkers\|Who Checks the Checkers]]: what makes outside verification meaningful.
 
 ## Appears in
 
@@ -70,14 +43,13 @@ Open questions:
 
 ## Further reading
 
-- [The Digital Envelope: Why Signal Is Different](https://wiobyrne.com/signal-the-digital-envelope/): how end-to-end encryption works, and what Signal can and can't see.
-- [Privacy vs. Security in 2026](https://wiobyrne.com/privacy-vs-security-in-2026/): why keeping data safe and keeping it private are different questions.
-- [Everything you need to know about encryption but were afraid to ask](https://wiobyrne.com/encryption/): an earlier introduction to encryption and what we should expect from companies and governments.
+- [The Digital Envelope: Why Signal Is Different](https://wiobyrne.com/the-digital-envelope-why-signal-is-different/): how end-to-end encryption works, and what Signal can and can't see.
+- [Privacy vs. Security in 2026](https://wiobyrne.com/privacy-vs-security-in-2026-why-the-distinction-matters-more-than-ever/): why keeping data safe and keeping it private are different questions.
 
 ## What changed
 
 - 2026-11-19: First published.
-- 2026-12-09: Added that a guarantee rests on math and standards that can fail, a question about updates, and a sharper open question about verification.
+- 2026-12-09: Rewritten as a shorter synthesis around what holds a commitment in place, with promises backed by consequences as a middle category. Detailed examples now live in the linked issues.
 
 ---
 
