@@ -125,7 +125,7 @@ Whenever a thing is done for the first time, it releases a little demon.
 - **[[Podcasts\|Podcasts]]** — Deep dive continues with recording and editing podcast content getting ready to share.
 - **[[MinuteEarth\|MinuteEarth]]** — Must-subscribe YouTube channel making complex ideas simple with specific approachable style.
 - **[[02 CURATE/Artificial Intelligence\|Artificial Intelligence]]** — Training computers like dogs instead of programming them, terribly fascinating future perspective.
-- **[[02 CURATE/Privacy\|Privacy]]** — Americans performing fewer online transactions due to privacy and security fears, Post-Snowden chilling effects.
+- **[[02 CURATE/Privacy\|02 CURATE/Privacy]]** — Americans performing fewer online transactions due to privacy and security fears, Post-Snowden chilling effects.
 - **[[Snapchat\|Snapchat]]** — Authentic self-expression away from fave-based economies, mundanity of regular lives is most captivating.
 - **[[Learning Theory\|Learning Theory]]** — Dr. Seuss and lexical density in learning to read, Emily Dickinson's backyard laboratory as naturalist.
 - **[[Pixel Synth\|Pixel Synth]]** — Scan images and interpret brightness values as notes and chords, listen to your art.

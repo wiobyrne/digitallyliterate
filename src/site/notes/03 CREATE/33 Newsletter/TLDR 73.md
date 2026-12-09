@@ -127,7 +127,7 @@ Responsibility to yourself means refusing to let others do your thinking, talkin
 - **[[Fake News\|Fake News]]** — Stanford study students don't know when news is fake results bleak, NPR tracked down creator digital bread crumbs left behind.
 - **[[Critical Evaluation\|Critical Evaluation]]** — In my dissertation studied critical evaluation online information, adults rarely critically interrogate what they read online.
 - **[[Online Harassment\|Online Harassment]]** — 47% internet users personally experienced, more than quarter refrained from posting out of fear harassment.
-- **[[02 CURATE/Privacy\|Privacy]]** — Snooper's Charter Investigatory Powers Bill ISPs keep full record, notions quickly vanish as we read write participate online.
+- **[[02 CURATE/Privacy\|02 CURATE/Privacy]]** — Snooper's Charter Investigatory Powers Bill ISPs keep full record, notions quickly vanish as we read write participate online.
 - **[[Investigatory Powers Bill\|Investigatory Powers Bill]]** — Sweeping legislation ISPs keep full record every site customers visited, this is something for us all to discuss networked space.
 - **[[Minecraft\|Minecraft]]** — Matthew Farber inspiring young writers building literacy skills, themed books toolkit for aspiring authors making writing relevant.
 - **[[Kevin Hodgson\|Kevin Hodgson]]** — Thanks for pointing out Ok Go The One Moment video, amazing mixtures of physics technology expression.

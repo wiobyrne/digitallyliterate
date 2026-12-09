@@ -159,7 +159,7 @@ Edward Snowden: Arguing that you don't care about the right to privacy because y
 - **[[Blockchain\|Blockchain]]** — Cognitive Authority Digital Badges and the Oracle of the Blockchain, thoughts on trust value and cognitive authority in badges.
 - **[[Digital Badges\|Digital Badges]]** — Oracle problem in blockchain integration with badges, trust and verification challenges.
 - **[[WalkMyWorld Project\|WalkMyWorld Project]]** — Learning Event 5 A Turning Point, about halfway through WalkMyWorld Project 2016.
-- **[[02 CURATE/Privacy\|Privacy]]** — Apple Encryption Case tech news event of the year, simple very important question do you have the right to privacy on your smartphone.
+- **[[02 CURATE/Privacy\|02 CURATE/Privacy]]** — Apple Encryption Case tech news event of the year, simple very important question do you have the right to privacy on your smartphone.
 - **[[02 CURATE/Encryption\|Encryption]]** — Mozilla video clearly explains how it helps keep you safe online, Berkman Center report myths and truths.
 - **[[Mozilla\|Mozilla]]** — Meet Encryption short video (1:16) product explaining encryption and safety online.
 - **[[OER\|OER]]** — Inside Higher Ed research faculty skeptical of digital content, I'm also intrigued by their apparent lack of knowledge and/or interest in open.

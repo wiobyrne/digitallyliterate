@@ -126,7 +126,7 @@ Problems are only opportunities in work clothes.
 - **[[Creative Commons\|Creative Commons]]** — Licensing workflow for open content, find cite correctly, I start discussions with this post.
 - **[[02 CURATE/Open Educational Resources\|Open Educational Resources]]** — Babson survey showing awareness improving, barriers to finding and evaluating materials.
 - **[[Growth Mindset\|Growth Mindset]]** — Carol Dweck research, Chile study showing mindset buffers poverty effects on achievement.
-- **[[02 CURATE/Privacy\|Privacy]]** — Edward Snowden changing digital parenting, more important and challenging decision than screen time.
+- **[[02 CURATE/Privacy\|02 CURATE/Privacy]]** — Edward Snowden changing digital parenting, more important and challenging decision than screen time.
 - **[[Digital Parenting\|Digital Parenting]]** — Week long family vacation, they were shocked we didn't want tablets while eating with family.
 - **[[Alan Levine\|Alan Levine]]** — Work and tools are staple of my teaching, blog is guide and exemplar for me.
 - **[[Mozilla Thimble\|Mozilla Thimble]]** — Ingredients of Me icebreaker, ImageSeek Teaching Kit for citing images, using this week in class.

@@ -173,7 +173,7 @@ Anaïs Nin: You live out the confusions until they become clear. Robots and priv
 - **[[Podcasts\|Podcasts]]** — Researching audio podcasts first post in the process, guidance on using Soundcloud to create and share audio content.
 - **[[Boston Dynamics\|Boston Dynamics]]** — Spot robot smaller version of Big Dog, originally built for military use before Google purchased company.
 - **[[Robots\|Robots]]** — Fido vs Spot Animal vs Robot, does this video get you excited or terrified of the future.
-- **[[02 CURATE/Privacy\|Privacy]]** — Apple legal brief in FBI case this is a fight Apple wants to happen in the court of public appeal.
+- **[[02 CURATE/Privacy\|02 CURATE/Privacy]]** — Apple legal brief in FBI case this is a fight Apple wants to happen in the court of public appeal.
 - **[[02 CURATE/Encryption\|Encryption]]** — As I've mentioned over the last three issues this is a very important case and story of the year in tech.
 - **[[First Amendment\|First Amendment]]** — Apple argument that creating code is comparable to freedom of speech, First Amendment prohibits government from compelling Apple to make code.
 - **[[Artists Workspaces\|Artists Workspaces]]** — Japanese artists hashtag I want to see artists work environments, I love learning about how other people create.

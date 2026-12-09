@@ -129,7 +129,7 @@ Nothing in life is to be feared, it is only to be understood. Now is the time to
 - **[[Internet Trends\|Internet Trends]]** — Mary Meeker 213 slide deck, growth slowing but giants building shares.
 - **[[02 CURATE/Digital Literacy Framework\|Digital Literacy Framework]]** — Print to pixel shifts in economy reading online and coding as writing.
 - **[[Internet Infrastructure\|Internet Infrastructure]]** — Submarine cables detailed tour from New Jersey to Britain shores, quite amazing.
-- **[[02 CURATE/Privacy\|Privacy]]** — NSA's Untangling the Web guide from 2007, weirdest thing you'll read this week.
+- **[[02 CURATE/Privacy\|02 CURATE/Privacy]]** — NSA's Untangling the Web guide from 2007, weirdest thing you'll read this week.
 - **[[Coding\|Coding]]** — Mimi Ito on coding camps needing more than enrollment, connected learning activities.
 
 ---

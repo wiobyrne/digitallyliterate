@@ -160,7 +160,7 @@ Bill Moyers: creativity is piercing the mundane to find the marvelous. Makers no
 
 **🌱 Connected Concepts**:
 
-- **[[02 CURATE/Privacy\|Privacy]]** — Turned off tracking to respect your privacy, believing in inherent value of work.
+- **[[02 CURATE/Privacy\|02 CURATE/Privacy]]** — Turned off tracking to respect your privacy, believing in inherent value of work.
 - **[[AdvocatED\|AdvocatED]]** — Publication launch on Medium, open publishing and scholarship challenges.
 - **[[Time Management\|Time Management]]** — Jeremiah Dillon Google email on makers vs managers, strive to be makers.
 - **[[Jim Groom\|Jim Groom]]** — Punk rock revolution and Internet singing directly to one another.
